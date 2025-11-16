@@ -1,0 +1,91 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #333;
+
+  background-image: 
+    linear-gradient(to bottom right, rgba(160, 233, 255, 0.7), rgba(246, 213, 247, 0.7)),
+    url('beautiful-rain-forest-ang-ka-nature-trail-doi-inthanon-national-park-thailand-36703721.webp');
+  background-size: 50%;       
+  background-repeat: repeat;  
+  background-attachment: fixed;
+  background-position: center;
+}
+
+header {
+  text-align: center;
+  background: rgba(0, 0, 0, 0.6);
+  color: white;
+  padding: 30px 10px;
+  font-size: 25px;
+  letter-spacing: 1px;
+}
+
+nav {
+  text-align: center;
+  background-color: #2a9df4;
+  padding: 10px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #ffde59;
+}
+
+section {
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 15px;
+  margin: 30px auto;
+  padding: 20px;
+  max-width: 800px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+}
+
+h2 {
+  color: #0077b6;
+  text-align: center;
+}
+
+.skills, .projects {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+}
+
+.skill, .project {
+  background: #caf0f8;
+  border: 2px solid #0077b6;
+  border-radius: 10px;
+  padding: 15px;
+  margin: 10px;
+  width: 200px;
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.skill:hover, .project:hover {
+  transform: scale(1.05);
+  background: #90e0ef;
+}
+
+img {
+  width: 100%;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+footer {
+  text-align: center;
+  background: rgba(0, 0, 0, 0.6);
+  color: white;
+  padding: 20px;
+  margin-top: 40px;
+}
